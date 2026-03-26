@@ -1,0 +1,107 @@
+:root {
+    --primary: #000307;
+    --accent: #3b82f6;
+    --success: #22c55e;
+    --danger: #ef4444;
+    --bg: #f5f5f5;
+    --text: #000;
+    --card-bg: #ffffff;
+}
+body.dark {
+    --primary: #0f172a;
+    --accent: #60a5fa;
+    --success: #4ade80;
+    --danger: #f87171;
+    --bg: #0b1220;
+    --text: #f1f5f9;
+    --card-bg: #1e293b;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    margin: 0;
+    text-align: center;
+    color: var(--text);
+}
+
+nav {
+    background: var(--primary);
+    padding: 15px;
+}
+nav h1{
+    color:white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input {
+    padding: 10px;
+    width: 70%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary { background: var(--accent); color: white; }
+.btn-success { background: var(--success); color: white; }
+.btn-danger { background: var(--danger); color: white; }
+.btn-delete{ background: grey;color:white;}
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.warning { color: red; }
+.good { color: green; }
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .btn {
+        display: block;
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    li {
+        text-align: left;
+    }
+}

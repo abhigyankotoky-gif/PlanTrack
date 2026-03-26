@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PlanTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h1>PlanTrack</h1>
+  <a href="index.html">Planner</a>
+  <a href="attendance.html">Attendance</a>
+  <button onclick="toggleDarkMode()" id="themeBtn" class="btn btn-primary">Dark Mode</button>
+</nav>
+
+<div class="container">
+  <h1>Study Planner</h1>
+
+  <input type="text" id="taskInput" placeholder="Enter task">
+  <button class="btn btn-primary" onclick="addTask()">Add</button>
+
+  <p id="taskCount">Tasks: 0</p>
+  <ul id="taskList" style="list-style-type:none"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
